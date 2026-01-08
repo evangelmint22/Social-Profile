@@ -1,0 +1,93 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+}
+
+body{
+    background-color: rgba(128, 128, 128, 0.145);
+}
+.profile-card{
+    background: linear-gradient(to right, blue, rgb(193, 6, 230));
+    height: 150px;
+    width: 400px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+
+}
+
+
+img{
+    width: 150px;
+    margin-left: 120px;
+}
+
+.profile-content{
+    background-color: white;
+    width: 400px;
+    height: 300px;
+    text-align: center;
+    padding: 60px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.profile-content h3{
+    font-size: 25px;
+    padding-bottom: 7px;
+}
+
+
+.stats{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding-top: 20px;
+    padding-bottom: 30px;
+    margin-bottom: 5px;
+}
+
+span{
+    color: blue;
+    font-weight: 600;
+    font-size: 20px;
+    
+}
+
+.sub{
+    color: black;
+    font-weight: 400;
+}
+
+a{
+
+    
+
+    color: white;
+    text-decoration: none;
+  
+}
+
+.btn{
+    background-color: blue;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    width: 200px;
+    margin: auto;
+
+     border-radius: 30px;
+     
+}
+
+
+main{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    margin-top: 150px;
+}
